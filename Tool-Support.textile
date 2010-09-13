@@ -42,6 +42,8 @@ h3. Cucumber "cousins"
 ** "Code Generator":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/task/Cuke4NukeCodeGeneration.rake
 ** "Erb Template":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/code_template/C%23_template.cs.erb
 ** "Generated C#":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/Cuke4Nuke/Framework/Languages/Steps.cs
+* "SpecFlow":http://www.specflow.org/
+* "Gherkin Editor":http://gherkineditor.codeplex.com/
 
 h2. Without full i18n support
 
@@ -51,7 +53,6 @@ h3. Editors
 
 * "JetBrains RubyMine":http://www.jetbrains.com/ruby/ - i18n support requested "here":http://youtrack.jetbrains.net/issue/RUBY-5853
 * "Cuke4Vs":http://github.com/henritersteeg/cuke4vs - i18n support requested "here":http://github.com/henritersteeg/cuke4vs/issues#issue/23
-* "Gherkin Editor":http://gherkineditor.codeplex.com/ - i18n support requested "here":http://gherkineditor.codeplex.com/WorkItem/View.aspx?WorkItemId=1
 
 h2. Tool Developers
 
