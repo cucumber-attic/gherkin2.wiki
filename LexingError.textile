@@ -22,19 +22,18 @@ Scenario: Foo
 </pre>
 
 To fix the error, add a @Feature:@ keyword to the top of the file:
-<pre>Feature: Get rich / die tryin'
-  As a user
-  I want something
-  So I can be rich
+<pre>Feature: Get rich
+As a user
+I want something
+So I can be rich
 </pre>
 
-
-
 h3. EOL Comments:
+
 h3. Typos
 
 The valid Gherkin tokens include...
-:
+
 h2. What to do when you encounter a LexingError
 
 h2. What is a LexingError, exactly?
