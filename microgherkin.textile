@@ -1,4 +1,4 @@
-microgherkin is a "microdata":http://www.w3.org/TR/html5/microdata.html vocabulary gherkin. Here is a proposed example:
+microgherkin is a "microdata":http://www.w3.org/TR/html5/microdata.html vocabulary for gherkin. Here is a proposed example:
 
 <pre>
 <section itemscope itemtype="http://cukes.info/Feature">
