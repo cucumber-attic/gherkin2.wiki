@@ -1,4 +1,4 @@
-If you see a LexingError when using Gherkin (or another piece of software that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. A similar situation is trying to use gcc to compile Ruby. It can't even start to work. Lexing errors look like this: 
+If you see a LexingError when using Gherkin (or another piece of software that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to compiling Ruby with gcc. It can't even start to work. Lexing errors look like this: 
 
 @features/h2.feature: Lexing error on line 1: 'As anybody'. (Gherkin::LexingError)@
 
