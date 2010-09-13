@@ -1,4 +1,4 @@
-There are several tools that "understand" Gherkin.
+Several tools recognize Gherkin source (feature files) in a similar way to the Gherkin library itself.
 
 h2. With full i18n support
 
