@@ -1,7 +1,7 @@
-If you see a LexingError when using Gherkin (or other software, like Cucumber, that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to compiling Ruby with gcc: it can't even start to work. That being said, there are a few common causes of lexing errors. 
-
- Error looks something like this: 
+Lexing errors look like this:
 @features/h2.feature: Lexing error on line 1: 'As anybody'. (Gherkin::LexingError)@
+
+If you see a LexingError when using Gherkin (or other software, like Cucumber, that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to trying to compile Ruby with gcc: it can't even start to work. That being said, there are a few common causes of lexing errors. 
 
 h2. Common Causes of LexingErrors
 
@@ -24,12 +24,14 @@ Scenario: Foo
 To fix the error, add a @Feature:@ keyword to the top of the file:
 
 <pre>Feature: Get rich
-As a user
-I want something
-So I can be rich
+  As a user
+  I want something
+  So I can be rich
 </pre>
 
-h3. EOL Comments:
+h3. EOL Comments
+* Comments are allowed *only* at the start of a line
+* 
 
 h3. Typos
 
