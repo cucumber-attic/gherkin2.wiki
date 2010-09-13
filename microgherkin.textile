@@ -1,0 +1,19 @@
+microgherkin is a "microdata":http://www.w3.org/TR/html5/microdata.html vocabulary gherkin. Here is a proposed example:
+
+<pre>
+<section itemscope itemtype="http://cukes.info/Feature">
+  <h1 itemprop="feature">This is the feature name</h1>
+  <h2 itemprop="scenario">This is the scenario name</h2>
+  <h3 itemprop="step">This is the step name</h3>
+  <table itemprop="step_table">
+    <tr>
+      <td>a</td>
+      <td>b</td>
+    </tr>
+    <tr>
+      <td>c</td>
+      <td>d</td>
+    </tr>
+  </table>
+</section>
+</pre>
