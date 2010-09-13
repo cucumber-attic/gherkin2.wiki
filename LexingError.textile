@@ -62,11 +62,12 @@ Feature: backwards
 This can be lexed--it is composed purely of valid tokens--but it is not a valid feature: it is backwards. As such it should not be parsed, and a ParseError is raised.  Now consider this: 
 
 <pre>Feature: my feature
-Scencdscdsjlkcsario: corrupt
+Scenario: my scenario
 Given a step
+Or another step
 </pre>
 
-This is "corrupt" Gherkin. "Scencdscdsjlkcsario" is not a valid keyword in any language. It cannot even be lexed, so Gherkin does the simple thing and raises a LexingError. 
+This is "corrupt" Gherkin. "Or" is not a valid keyword in any language. It cannot even be lexed, so Gherkin does the simple thing and raises a LexingError. 
 
 If you've gotten this far you may as well learn about the payoff. This design allows us to define different valid subsets of the Gherkin language by implementing different parsers, which is much easier than changing the lexer to accomodate all sorts of special cases, or "faking it out" whenever you need just a small bite of Gherkin. Cucumber already takes advantage of this by using separate parsers for feature files and lists of steps. 
 
