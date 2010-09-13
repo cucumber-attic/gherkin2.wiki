@@ -1,1 +1,1 @@
-Welcome to the gherkin wiki!
+Gherkin is a parser for Gherkin, a "business-readable domain-specific DSL": http://martinfowler.com/bliki/BusinessReadableDSL.html for behavior-driven development. 
