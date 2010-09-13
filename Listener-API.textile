@@ -1,4 +1,4 @@
-Gherkin tokenizes its input and sends the results to a listener object. So to use Gherkin, you'll need an object which responds to the calls in this listener interface. To implement a listener, you'll need an object which responds to the methods signatures below.
+Gherkin tokenizes its input and sends the results to a listener object. So to use Gherkin, you'll need an object which responds to the calls in this listener interface. To implement a listener, you'll need an object which responds to the method signatures below.
 
 All keywords are the I18N names for the event ("Feature" for English, "Egenskap" for Norwegian, etc).
 
