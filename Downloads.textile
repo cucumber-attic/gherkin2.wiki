@@ -4,7 +4,18 @@ h2. Ruby gems
 
 <pre>gem install gherkin</pre>
 
-Depending on your ruby platform (MRI on Linux/OS X, MRI on Windows (mingw32 or mswin32 build) or JRuby) this will install the right gem for you. See all the gems at "Gemcutter":http://rubygems.org/gems/gherkin.
+Since the gherkin gem contains native code it is packaged for several different Ruby platforms:
+
+|_. Gem extension|_. Ruby interpreter|_. Explanation|
+|| MRI on a POSIX system | Contains C source code for the lexer. Gets compiled during <code>gem install</code> |
+|java| JRuby | Contains gherkin.jar, which is a pure Java lexer |
+|i386-mingw32| MRI (new) on Windows | Contains precompiled C lexer |
+|i386-mswin32| MRI (old) on Windows | Contains precompiled C lexer |
+|universal-dotnet| IronRuby | Contains IKVM build of gherkin.jar |
+
+When you run <code>gem install gherkin</code> (or if you install another gem, like cucumber that depends on the gherkin gem) you should get the appropriate version for your Ruby interpreter.
+
+See all the gems at "Gemcutter":http://rubygems.org/gems/gherkin.
 
 h2. Pure Java Jar
 
@@ -41,7 +52,7 @@ You can see an example of how this dll is used from .NET in "this example":http:
 
 The exe file produced from this example is not released, but there is another exe file that is just a pure ikvmc build of the jar - in exe mode.
 
-h3. .NET exe
+h2. .NET exe
 
 The same jar file that is the basis of the dll is also built as a .NET exe file. (This is possible since the jar file has a main class). You can try it out like this:
 
