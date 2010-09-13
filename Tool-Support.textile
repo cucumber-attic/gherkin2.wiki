@@ -20,6 +20,7 @@ h3. Editors
 ** "Code Generator":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/Rakefile
 ** "Erb Template":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs.erb
 ** "Generated Lexer":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs
+
 h3. Syntax highlighters
 
 * "Pygments lexer for Gherkin":http://github.com/bmabey/gherkin-pygments-lexer (Used by GitHub).
