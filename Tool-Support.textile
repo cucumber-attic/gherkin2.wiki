@@ -11,6 +11,10 @@ h3. Editors
 ** "Code Generator":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Support/bundle_tasks/syntax.rake
 ** "Erb Template":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
 ** "Generated Lexer":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
+* "vim-cucumber":http://github.com/tpope/vim-cucumber/
+** Someone please insert a picture
+** (Code generator not part of the project)
+** "Generated Lexer":http://github.com/tpope/vim-cucumber/blob/master/syntax/cucumber.vim
 
 h3. Syntax highlighters
 
