@@ -3,50 +3,37 @@ The Gherkin syntax is not really specified anywhere except as Treetop files in C
 Not exact BNF yet but massaging into valid BNF.
 <pre><code>
 feature ::= white comment white tags white header background? feature_elements comment?
-
 header ::= (!(scenario_outline | scenario | background) .)*
-
 scenario ::= comment tags white scenario_keyword space* lines_to_keyword white steps white
 scenario_outline ::= comment tags white scenario_outline_keyword space* lines_to_keyword white steps examples_sections white
 background ::= comment white background_keyword space* lines_to_keyword? (eol+ | eof) steps
-
 tags ::= white (tag (space|eol)+)*
 tag ::= '@' ([^@\r\n\t ])+
-
 comment ::= (comment_line white)*
 comment_line ::= space* '#' line_to_eol
-
 feature_elements ::= (scenario | scenario_outline)*
-
 steps ::= step*
 step ::= comment space* step_keyword keyword_space line_to_eol (eol+ | eof) multiline_arg? white
-
 examples_sections ::= examples*
 examples ::= comment space* examples_keyword space* lines_to_keyword? eol table white
-
 multiline_arg ::=  table | py_string
-
 py_string ::= open_py_string (!close_py_string .)* close_py_string
 open_py_string :: = space* '"""' space* eol
 close_py_string ::= eol space* quotes:'"""' white
-
 cell ::= [^\r\n|] '|'
 row ::= '|' cell+ eol
 table ::= row+
-
 step ::= step_keyword [^\r\n]+ eol
 step_keyword ::= 'Given' | 'When' | 'Then' | 'And' | 'But'
 examples_keyword ::= 'Examples:'
 scenario_outline_keyword ::= 'Scenario Outline:'
 scenario_keyword ::= 'Scenario:'
 background_keyword ::= 'Background:'
-
 lines_to_keyword ::= (!(eol space* reserved_words_and_symbols) .)*
 reserved_words_and_symbols ::= (step_keyword keyword_space) | scenario_keyword | scenario_outline_keyword | table | tag | comment_line
-
 space ::= ' ' | '\t'
 eol ::= '\r'? '\n'
 white ::= (space | eol)*
-</code></pre>
+</code> </pre> 
 
 Not much, but it's a start. One suggestion has been to specify Gherkin in the LBNF format used by "bnfc":http://www.cs.chalmers.se/Cs/Research/Language-technology/BNFC/ and defined in great detail "here":http://www.cs.chalmers.se/Cs/Research/Language-technology/BNFC/doc/LBNF-report.pdf [PDF]. This would allow others to easily create parser generators in any of the languages bnfc supports. 
