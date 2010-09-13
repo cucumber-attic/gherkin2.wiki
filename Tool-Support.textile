@@ -37,4 +37,4 @@ h2. Cucumber cousins with full i18n support
 
 h2. Tool Developers
 
-If you're developing a tool that understands Gherkin, *please* make it i18n aware. Just look at some of the code generators above. All it takes is a little bit of Ruby/Rake and an Erb template that uses <code>Gherkin::I18n.keyword_regexp<code> to generate a Python, Java, C# or whatever file that is part of your tool. 
+If you're developing a tool that understands Gherkin, *please* make it i18n aware. Just look at some of the code generators above. All it takes is a little bit of Ruby/Rake and an Erb template that uses <code>Gherkin::I18n.keyword_regexp</code> to generate a Python, Java, C# or whatever file that is part of your tool. 
