@@ -4,3 +4,4 @@ The Gherkin project is a cross-platform, fast "Ragel":http://www.complang.org/ra
 * Gherkin [[BNF]] 
 * [[Listener API]]
 * [[Tool Support]]
+* [[LexingError]]
