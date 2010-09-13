@@ -7,15 +7,19 @@ All of the tools below support all of the i18n translations of the Gherkin gramm
 h3. Editors
 
 * "Cucumber TextMate Bundle":http://github.com/aslakhellesoy/cucumber-tmbundle
-** !http://img.skitch.com/20100325-kaa9xuxtrcxbh3532tay5ujqbr.jpg!:http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature
+** !http://img.skitch.com/20100325-kaa9xuxtrcxbh3532tay5ujqbr.jpg!
 ** "Code Generator":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Support/bundle_tasks/syntax.rake
 ** "Erb Template":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
 ** "Generated Lexer":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
 * "vim-cucumber":
-** !http://img.skitch.com/20100325-xkhdecn86s9qafx314cs7mmfey.jpg!:http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature
+** !http://img.skitch.com/20100325-xkhdecn86s9qafx314cs7mmfey.jpg!
 ** (Code generator not part of the project)
 ** "Generated Lexer":http://github.com/tpope/vim-cucumber/blob/master/syntax/cucumber.vim
-
+* "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/
+** !http://img.skitch.com/20100330-f72eiagtdky7uwpwni6xihwfcb.jpg!
+** "Code Generator":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/Rakefile
+** "Erb Template":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs.erb
+** "Generated Lexer":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs
 h3. Syntax highlighters
 
 * "Pygments lexer for Gherkin":http://github.com/bmabey/gherkin-pygments-lexer (Used by GitHub).
@@ -46,7 +50,6 @@ h3. Editors
 * "cucumber.el (Emacs)":http://github.com/michaelklishin/cucumber.el - i18n support requested "here":http://github.com/michaelklishin/cucumber.el/issues/issue/7
 * "JetBrains RubyMine":http://www.jetbrains.com/ruby/ - i18n support requested "here":http://youtrack.jetbrains.net/issue/RUBY-5853
 * "Cuke4Vs":http://github.com/henritersteeg/cuke4vs - i18n support requested "here":http://github.com/henritersteeg/cuke4vs/issues#issue/23
-* "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/ - i18n support requested "here":http://github.com/QuBiT/cucumber-netbeans-plugin/issues#issue/22
 * "Gherkin Editor":http://gherkineditor.codeplex.com/ - i18n support requested "here":http://gherkineditor.codeplex.com/WorkItem/View.aspx?WorkItemId=1
 
 h2. Tool Developers
