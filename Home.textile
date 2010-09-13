@@ -1,7 +1,6 @@
-The Gherkin project is a fast Ragel based parser for the Gherkin language, a "business-readable domain-specific DSL":http://martinfowler.com/bliki/BusinessReadableDSL.html for behavior-driven development. It is the parser that fuels "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber, and it is also fueling a host of other tools. See [[Tool Support for more]]. 
+The Gherkin project is a fast "Ragel":http://www.complang.org/ragel based parser for the Gherkin language, a "business-readable domain-specific DSL":http://martinfowler.com/bliki/BusinessReadableDSL.html for behavior-driven development. It is the parser that fuels "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber, and it is also fueling a host of other tools. See [[Tool Support for more]]. 
 
 * [[Downloads]]
-* "Ragel":http://www.complang.org/ragel
 * Gherkin [[BNF]] 
 * [[Listener API]]
 * [[Tool Support]]
