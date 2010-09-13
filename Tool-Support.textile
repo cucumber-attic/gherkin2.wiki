@@ -18,7 +18,7 @@ h3. Editors
 
 h3. Syntax highlighters
 
-* "Pygments lexer for Gherkin":http://github.com/aslakhellesoy/gherkin-pygments-lexer (Used by GitHub).
+* "Pygments lexer for Gherkin":http://github.com/bmabey/gherkin-pygments-lexer (Used by GitHub).
 ** !http://img.skitch.com/20100325-fjkyim5ur514r4y8upqc3a5he5.jpg!:http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature
 ** "Code Generator":http://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/Rakefile
 ** "Erb Template":http://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/lexer.erb.py
