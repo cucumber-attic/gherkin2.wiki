@@ -18,8 +18,8 @@ h3. Editors
 * "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/
 ** !http://img.skitch.com/20100330-f72eiagtdky7uwpwni6xihwfcb.jpg!
 ** "Code Generator":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/Rakefile
-** "Erb Template":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs.erb
-** "Generated Lexer":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/info/cukes/feature/feature.nbs
+** "Erb Template":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/qubit/cucumber/editor/feature.nbs.erb
+** "Generated Lexer":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/qubit/cucumber/editor/feature.nbs
 * "cucumber.el":http://github.com/michaelklishin/cucumber.el (Emacs)
 
 h3. Syntax highlighters
