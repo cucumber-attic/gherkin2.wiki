@@ -8,7 +8,7 @@ Depending on your ruby platform (MRI on Linux/OS X, MRI on Windows (mingw32 or m
 
 h2. Pure Java Jar
 
-You can download the a gherkin jar from the "Cucumber Maven Repo":http://cukes.info/maven/gherkin/gherkin/
+You can download the gherkin jar from the "Cucumber Maven Repo":http://cukes.info/maven/gherkin/gherkin/
 
 If you're using Maven, just add the repo:
 
