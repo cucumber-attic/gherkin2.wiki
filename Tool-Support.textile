@@ -17,10 +17,10 @@ h3. Without full i18n support
 
 These tools don't (yet) support all of Gherkin's 40 translations. (It would be easy for their maintainers to make them support it - see Tool Developers below).
 
-* "JetBrains RubyMine":http://www.jetbrains.com/ruby/
-* "Cuke4Vs":http://github.com/henritersteeg/cuke4vs
-* "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/
-* "Gherkin Editor":http://gherkineditor.codeplex.com/
+* "JetBrains RubyMine":http://www.jetbrains.com/ruby/ - i18n support requested "here":http://youtrack.jetbrains.net/issue/RUBY-5853
+* "Cuke4Vs":http://github.com/henritersteeg/cuke4vs - i18n support requested "here":http://github.com/henritersteeg/cuke4vs/issues#issue/23
+* "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/ - i18n support requested "here":http://github.com/QuBiT/cucumber-netbeans-plugin/issues#issue/22
+* "Gherkin Editor":http://gherkineditor.codeplex.com/ - i18n support requested "here":http://gherkineditor.codeplex.com/WorkItem/View.aspx?WorkItemId=1
 
 h2. Cucumber cousins with full i18n support
 
