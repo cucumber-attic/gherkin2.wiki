@@ -1,4 +1,5 @@
 Lexing errors look like this:
+
 @features/h2.feature: Lexing error on line 1: 'As anybody'. (Gherkin::LexingError)@
 
 If you see a LexingError when using Gherkin (or other software, like Cucumber, that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to trying to compile Ruby with gcc: it can't even start to work. That being said, there are a few common causes of lexing errors. 
@@ -29,16 +30,14 @@ To fix the error, add a @Feature:@ keyword to the top of the file:
   So I can be rich
 </pre>
 
+h3. Typos
+They happen. When you see a lexing error, it might be a typo. Read the error carefully and review the input source at the line mentioned. You'll usually see the typo right away; often a missing or misplaced colon after a keyword. 
+
 h3. EOL Comments
 * Comments are allowed *only* at the start of a line
-* 
-
-h3. Typos
-
-The valid Gherkin tokens include...
+* Comments are *not* allowed at the end of the line, and in some cases may be interpreted as part of that line (as with a Given/When/Then step)
+* Comments are best used to comment out a single step or table row. If you feel like using a comment to clarify your intention, ask yourself if it is possible to include that detail in a step name or a scenario or feature description. 
 
 h2. What to do when you encounter a LexingError
 
-h2. What is a LexingError, exactly?
-
-(include LexingError vs ParsingError and the difference between the two)
+Look over the common causes. If you still can't figure out what is wrong, you may have found a bug in the Lexer. Open an issue in the Gherkin tracker describing how to reproduce, or hop onto the #cucumber IRC channel and ask for help or verification there. 
