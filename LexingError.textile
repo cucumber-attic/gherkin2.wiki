@@ -1,4 +1,4 @@
-If you see a LexingError when using Gherkin, it is because Gherkin cannot continue with the input it has been provided. It's difficult to provide a good error message, because while the set of all valid inputs is rather small, the set of all invalid inputs is rather (infinitely) large. Nevertheless, there are a few common causes of lexing errors.
+If you see a LexingError when using Gherkin, it is because Gherkin cannot continue with the input it has been provided. <--- should be clearer or simpler. It's difficult to provide a good error message, because while the set of all valid inputs is rather small, the set of all invalid inputs is rather (infinitely) large. Nevertheless, there are a few common causes of lexing errors.
 
 h2. Common Causes of LexingErrors
 
