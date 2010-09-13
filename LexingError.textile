@@ -10,6 +10,6 @@ Plain old fashioned typos
 
 The valid Gherkin tokens include...
 
-
+h2. What is a LexingError, exactly?
 
 (include LexingError vs ParsingError and the difference between the two?)
