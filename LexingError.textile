@@ -45,7 +45,7 @@ h2. What to do when you encounter a LexingError
 
 Look over the common causes. If you still can't figure out what is wrong, you may have found a bug in the Lexer. Open an issue in the Gherkin tracker describing how to reproduce the bug, or hop onto the #cucumber IRC channel and ask for help or verification there. See "the cucumber wiki on getting in touch":http://wiki.github.com/aslakhellesoy/cucumber/get-in-touch for more details on finding help. 
 
-h2. LexingError vs. ParsingError
+h2. LexingError vs. ParseError
 
 If you are wondering why lexing errors are so cryptic and parsing errors are much clearer (as far as errors go), the answer is to understand where the errors are raised during typical usage. This will also explain why it is so difficult to create a more helpful lexing error. 
 
@@ -59,7 +59,14 @@ Scenario: Confused
 Feature: backwards
 </pre>
 
-This can be lexed--it is composed purely of valid tokens--but it would do no good to parse this as a valid feature: it is backwards. 
+This can be lexed--it is composed purely of valid tokens--but it is not a valid feature: it is backwards. As such it should not be parsed, and a ParseError is raised.  Now consider this: 
+
+<pre>Feature: my feature
+Scencdscdsjlkcsario: corrupt
+Given a step
+</pre>
+
+This is "corrupt" Gherkin. "Scencdscdsjlkcsario" is not a valid keyword in any language. As such it cannot even be lexed. Gherkin does the simple thing, doesn't even try to recover, and raises a LexingError. 
 
 If you've gotten this far you may as well learn about the payoff. This (extremely common) design allows us to define different valid subsets of the Gherkin language by implementing different parsers, which is much easier than changing the lexer to accomodate all sorts of special cases, or "faking it out" whenever you need just a small bite of Gherkin. Cucumber already takes advantage of this by using separate parsers for feature files and lists of steps. 
 
