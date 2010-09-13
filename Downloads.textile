@@ -33,4 +33,4 @@ If you're using Maven, just add the repo:
 
 h2. .NET .dll
 
-The .NET .dll can be downloaded right here at Github, from the "download":http://github.com/aslakhellesoy/gherkin/downloads section. The .dll file is built from the pure java gherkin.jar with <code>ikvmc</code>. In order to use the .dll you will also need <code>IKVM.OpenJDK.Core</code>, <code>IKVM.OpenJDK.Text</code> and <code>IKVM.Runtime<code> from "IKVM":http://www.ikvm.net/.
+The .NET .dll can be downloaded right here at Github, from the "download":http://github.com/aslakhellesoy/gherkin/downloads section. The .dll file is built from the pure java gherkin.jar with <code>ikvmc</code>. In order to use the .dll you will also need <code>IKVM.OpenJDK.Core</code>, <code>IKVM.OpenJDK.Text</code> and <code>IKVM.Runtime</code> from "IKVM":http://www.ikvm.net/.
