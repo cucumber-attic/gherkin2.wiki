@@ -38,3 +38,5 @@ h2. Cucumber cousins with full i18n support
 h2. Tool Developers
 
 If you're developing a tool that understands Gherkin, *please* make it i18n aware. Just look at some of the code generators above. All it takes is a little bit of Ruby/Rake and an Erb template that uses <code>Gherkin::I18n.keyword_regexp</code> to generate a Python, Java, C# or whatever file that is part of your tool. 
+
+Some tool developers have built-in handling of fragments like <code>In order to</code>, <code>As a</code> and <code>I want</code>. (This is a common narrative style for feature headers). We recommend that you *do not* try to recognize or highlight this. People should be feee to choose the wording they want. Moreover, we don't have translations of those fragments, and even if we did, this style is too prescriptive. Gherkin lets you formulate feature narratives how you want, and so whould related tools.
