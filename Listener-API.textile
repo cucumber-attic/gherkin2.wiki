@@ -1,21 +1,21 @@
-Gherkin tokenizes its input and sends the results to a listener object. So to use Gherkin, you'll need an object which responds to the calls in this listener interface. 
+Gherkin tokenizes its input and sends the results to a listener object. So to use Gherkin, you'll need an object which responds to the calls in this listener interface. To implement a listener, you'll need an object which responds to the methods signatures below.
 
-Calls methods on the listener corresponding to events as they happen. All keywords are the I18N names for the event ("Feature" for English, "Egenskap" for Norwegian, etc).
+All keywords are the I18N names for the event ("Feature" for English, "Egenskap" for Norwegian, etc).
 
-  feature(keyword, content, line_number)
-  background(keyword, content, line_number)
-  scenario(keyword, content, line_number)
-  scenario_outline(keyword, content, line_number)
-  examples(keyword, content, line_number)
-  step(keyword, content, line_number)
-  comment(content, line_number)
-  tag(tag_name, line_number)
-  table(content_array, line_number)
-  py_string(content, line_number, start_column)
+bc. feature(keyword, content, line_number)
+background(keyword, content, line_number)
+scenario(keyword, content, line_number)
+scenario_outline(keyword, content, line_number)
+examples(keyword, content, line_number)
+step(keyword, content, line_number)
+comment(content, line_number)
+tag(tag_name, line_number)
+table(content_array, line_number)
+py_string(content, line_number, start_column)
 
 ParsingError will be raised if Gherkin cannot continue parsing input.
 
 SyntaxError will be raised if the text to scan is well formed, but syntactically incorrect:
 
-  Gherkin::Feature.new('it', Listener.new) raises FeatureSyntaxError on error
-  Gherkin::Feature.new('en', AstBuilder.new, :raise_on_error => false) sends #syntax_error message to listener
+bc. Gherkin::Feature.new('it', Listener.new) raises FeatureSyntaxError on error
+Gherkin::Feature.new('en', AstBuilder.new, :raise_on_error => false) sends #syntax_error message to listener
