@@ -1,1 +1,9 @@
 The Gherkin syntax is not really specified anywhere except as Treetop files in Cucumber.  One of the aims of the project is to define Gherkin in BNF.
+
+bc. eol ::= '\r'? '\n'
+cell ::= [^\r\n|] '|'
+row ::= '|' cell+ eol
+table ::= row+
+step ::= step_keyword [^\r\n]+ eol
+step_keyword ::= 'Given' | 'When' | 'Then' | 'And' | 'But'
+ 
