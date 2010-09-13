@@ -6,4 +6,5 @@ row ::= '|' cell+ eol
 table ::= row+
 step ::= step_keyword [^\r\n]+ eol
 step_keyword ::= 'Given' | 'When' | 'Then' | 'And' | 'But'
- 
+
+Not much, but it's a start. 
