@@ -1,0 +1,40 @@
+There are several tools that "understand" Gherkin.
+
+h2. Editors and code highlighters
+
+h3. With full i18n support
+
+* "Pygments lexer for Gherkin":http://github.com/aslakhellesoy/gherkin-pygments-lexer which is used by GitHub and supports all "of":http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/no/features/summering.feature the "i18n":http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/ja/features/addition.feature languages "of":http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature Gherkin.
+** "Code Generator":http://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/Rakefile
+** "Erb Template":http://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/lexer.erb.py
+** "Generated Lexer":http://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/gherkin_lexer/__init__.py
+* "Cucumber TextMate Bundle":http://github.com/aslakhellesoy/cucumber-tmbundle
+** "Code Generator":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Support/bundle_tasks/syntax.rake
+** "Erb Template":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
+** "Generated Lexer":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
+
+h3. Without full i18n support
+
+These tools don't (yet) support all of Gherkin's 40 translations. (It would be easy for their maintainers to make them support it - see Tool Developers below).
+
+* "JetBrains RubyMine":http://www.jetbrains.com/ruby/
+* "Cuke4Vs":http://github.com/henritersteeg/cuke4vs
+* "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/
+* "Gherkin Editor":http://gherkineditor.codeplex.com/
+
+h2. Cucumber cousins with full i18n support
+
+* "Cuke4Duke":http://wiki.github.com/aslakhellesoy/cuke4duke/
+** "Code Generator":http://github.com/aslakhellesoy/cuke4duke/blob/master/Rakefile#L30
+** "Erb Template (Java)":http://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/code_generator/java_annotation.erb
+** "Generated Java":http://github.com/aslakhellesoy/cuke4duke/tree/master/cuke4duke/src/main/java/cuke4duke/annotation/
+** "Erb Template (Scala)":http://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/code_generator/scala_trait.erb
+** "Generated Scala":http://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/scala/cuke4duke/scala/I18n.scala
+* "Cuke4Nuke":http://github.com/richardlawrence/Cuke4Nuke
+** "Code Generator":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/task/Cuke4NukeCodeGeneration.rake
+** "Erb Template":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/code_template/C%23_template.cs.erb
+** "Generated C#":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/Cuke4Nuke/Framework/Languages/Steps.cs
+
+h2. Tool Developers
+
+If you're developing a tool that understands Gherkin, *please* make it i18n aware. Just look at some of the code generators above. All it takes is a little bit of Ruby/Rake and an Erb template that uses <code>Gherkin::I18n.keyword_regexp<code> to generate a Python, Java, C# or whatever file that is part of your tool. 
