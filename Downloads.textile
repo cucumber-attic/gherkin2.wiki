@@ -51,7 +51,7 @@ or a single file
 
 <pre>gherkin.exe features/my_feature.feature</pre>
 
-Both of the above will parse feature files and print a dot for every step. Not very useful, except for benchmarking, checking the validity of .feature files and verifying that the ikvmc build actually works.. There is nothing else going on than parsing and printing. Cucumber still does the actual _execution_ of the feature files.
+Both of the above will parse feature files and print a dot for every step. Not very useful, except for benchmarking, checking the validity of .feature files and verifying that the ikvmc build actually works. There is nothing else going on than parsing and printing.
 
 If you want to pretty print the feature files instead of just dots, pass a second (arbitrary) argument - e.g.
 
