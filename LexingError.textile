@@ -9,6 +9,17 @@ h3. Missing Feature header
 * Usually affects users upgrading from versions of Cucumber older than 0.7.0
 * Gherkin replaced Treetop as the feature-file parser beginning with v0.7.0, and Gherkin is less permissive than Treetop
 
+For example: if you have a feature file that looks like this: 
+
+<pre>
+As a user
+I want something
+So I can be rich
+
+Scenario: Foo
+  When Bar
+  Then Baz
+</pre>
 
 If you see an error similar to this:  when you run Cucumber, 
 
