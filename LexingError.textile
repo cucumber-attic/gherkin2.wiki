@@ -7,6 +7,7 @@ If you see a LexingError when using Gherkin (or other software, like Cucumber, t
 h2. Common Causes of LexingErrors
 
 h3. Missing Feature header
+
 * *To fix*: Add a @Feature:@ keyword (or appropriate translation) to the top of the offending file 
 * Usually affects users upgrading from versions of Cucumber older than 0.7.0
 * Gherkin replaced Treetop as the feature-file parser beginning with v0.7.0, and Gherkin is less permissive than Treetop
@@ -31,9 +32,11 @@ To fix the error, add a @Feature:@ keyword to the top of the file:
 </pre>
 
 h3. Typos
+
 They happen. When you see a lexing error, it might be a typo. Read the error carefully and review the input source at the line mentioned. You'll usually see the typo right away; often a missing or misplaced colon after a keyword. 
 
 h3. EOL Comments
+
 * Comments are allowed *only* at the start of a line
 * Comments are *not* allowed at the end of the line, and in some cases may be interpreted as part of that line (as with a Given/When/Then step)
 * Comments are best used to comment out a single step or table row. If you feel like using a comment to clarify your intention, ask yourself if it is possible to include that detail in a step name or a scenario or feature description. 
