@@ -1,7 +1,10 @@
-If you see a LexingError when using Gherkin, it is because Gherkin cannot continue with the input it has been provided.
+If you see a LexingError when using Gherkin, it is because Gherkin cannot continue with the input it has been provided. It's difficult to provide a good error message, because while the set of all valid inputs is rather small, the set of all invalid inputs is rather (infinitely) large.
 
+Causes: 
 Most of the times this is seen in the wild is because a feature file is missing the "Feature:" header... see the notes about 0.7.0.
 
 The valid Gherkin tokens include...
+
+EOL comments 
 
 (include LexingError vs ParsingError and the difference between the two?)
