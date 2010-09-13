@@ -2,4 +2,6 @@ If you see a LexingError when using Gherkin, it is because Gherkin cannot contin
 
 Most of the times this is seen in the wild is because a feature file is missing the "Feature:" header... see the notes about 0.7.0.
 
+The valid Gherkin tokens include...
+
 (include LexingError vs ParsingError and the difference between the two?)
