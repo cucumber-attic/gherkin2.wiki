@@ -2,11 +2,9 @@ If you see a LexingError when using Gherkin, it is because Gherkin cannot contin
 
 h2. Common Causes of LexingErrors
 
-Most of the times this is seen in the wild is because a feature file is missing the "Feature:" header... see the notes about 0.7.0.
-
-EOL comments 
-
-Plain old fashioned typos
+* Missing Feature: header Most of the times this is seen in the wild is because a feature file is missing the "Feature:" header... see the notes about 0.7.0.
+* EOL Comments:
+* Typos
 
 The valid Gherkin tokens include...
 
