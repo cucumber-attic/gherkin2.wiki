@@ -1,1 +1,1 @@
-Nothing to see here yet.
+Gherkin tokenizes its input and sends the results to a listener object. So to use Gherkin, you'll need an object which responds to the calls in this listener interface. 
