@@ -7,7 +7,7 @@ h2. Ruby gems
 Since the gherkin gem contains native code it is packaged for several different Ruby platforms:
 
 |_. Gem extension|_. Ruby interpreter|_. Explanation|
-|| MRI on a POSIX system | Contains C source code for the lexer. Gets compiled during <code>gem install</code> |
+| (none) | MRI on a POSIX system | Contains C source code for the lexer. Gets compiled during <code>gem install</code> |
 |java| JRuby | Contains gherkin.jar, which is a pure Java lexer |
 |i386-mingw32| MRI (new) on Windows | Contains precompiled C lexer |
 |i386-mswin32| MRI (old) on Windows | Contains precompiled C lexer |
