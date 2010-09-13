@@ -43,6 +43,7 @@ These tools don't (yet) support all of Gherkin's 40 translations. (It would be e
 
 h3. Editors
 
+* "cucumber.el (Emacs)":http://github.com/michaelklishin/cucumber.el - i18n support requested "here":http://github.com/michaelklishin/cucumber.el/issues/issue/7
 * "JetBrains RubyMine":http://www.jetbrains.com/ruby/ - i18n support requested "here":http://youtrack.jetbrains.net/issue/RUBY-5853
 * "Cuke4Vs":http://github.com/henritersteeg/cuke4vs - i18n support requested "here":http://github.com/henritersteeg/cuke4vs/issues#issue/23
 * "Cucumber Netbeans Plugin":http://wiki.github.com/QuBiT/cucumber-netbeans-plugin/ - i18n support requested "here":http://github.com/QuBiT/cucumber-netbeans-plugin/issues#issue/22
