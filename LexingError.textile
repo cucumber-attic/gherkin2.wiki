@@ -11,8 +11,7 @@ h3. Missing Feature header
 * Gherkin replaced Treetop as the feature-file parser beginning with v0.7.0, and Gherkin is less permissive than Treetop
 
 For example: this feature file with throw a lexing error with Cucumber v0.7.0 and later: 
-<pre>
-As a user
+<pre>As a user
 I want something
 So I can be rich
 
