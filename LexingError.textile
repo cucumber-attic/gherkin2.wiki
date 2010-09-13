@@ -1,10 +1,14 @@
-If you see a LexingError when using Gherkin, it is because Gherkin cannot continue with the input it has been provided. <--- should be clearer or simpler. It's difficult to provide a good error message, because while the set of all valid inputs is rather small, the set of all invalid inputs is rather (infinitely) large. Nevertheless, there are a few common causes of lexing errors.
+If you see a LexingError when using Gherkin (or another piece of software that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize. Lexing errors look like this: 
+
+@features/h2.feature: Lexing error on line 1: 'As anybody'. (Gherkin::LexingError)@
 
 h2. Common Causes of LexingErrors
 
-h3. Missing Feature header 
-* Usually effects users upgrading from versions of Cucumber older than 0.7.0
+h3. Missing Feature header
+* Usually affects users upgrading from versions of Cucumber older than 0.7.0
 * Gherkin replaced Treetop as the feature-file parser beginning with v0.7.0, and Gherkin is less permissive than Treetop
+
+If you see an error similar to this:  when you run Cucumber, 
 
 h3. EOL Comments:
 h3. Typos
