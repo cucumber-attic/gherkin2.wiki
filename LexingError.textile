@@ -1,4 +1,4 @@
-If you see a LexingError when using Gherkin (or another piece of software that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to compiling Ruby with gcc: it can't even start to work. That being said, there are a few common causes of lexing errors. 
+If you see a LexingError when using Gherkin (or other software, like Cucumber, that uses Gherkin), it is because Gherkin has been fed some input which it cannot recognize *at all*. It is a situation similar to compiling Ruby with gcc: it can't even start to work. That being said, there are a few common causes of lexing errors. 
 
 h2. Common Causes of LexingErrors
 
