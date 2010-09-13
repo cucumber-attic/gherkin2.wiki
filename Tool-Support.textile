@@ -7,6 +7,7 @@ All of the tools below support all of the i18n translations of the Gherkin gramm
 h3. Editors
 
 * "Cucumber TextMate Bundle":http://github.com/aslakhellesoy/cucumber-tmbundle
+** !http://img.skitch.com/20100325-kaa9xuxtrcxbh3532tay5ujqbr.jpg!
 ** "Code Generator":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Support/bundle_tasks/syntax.rake
 ** "Erb Template":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
 ** "Generated Lexer":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
