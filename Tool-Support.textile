@@ -44,6 +44,9 @@ h3. Cucumber "cousins"
 ** "Generated C#":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/Cuke4Nuke/Framework/Languages/Steps.cs
 * "SpecFlow":http://www.specflow.org/
 * "Gherkin Editor":http://gherkineditor.codeplex.com/
+* "SpecLog":http://www.speclog.net/ 
+** For building living documentation systems using Gherkin feature files
+** !http://img.skitch.com/20110319-kbicc2wesepg6dwpb2b5bf42ks.jpg!
 
 h2. Without full i18n support
 
