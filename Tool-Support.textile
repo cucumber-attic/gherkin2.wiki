@@ -43,8 +43,8 @@ h3. Cucumber "cousins"
 ** "Erb Template":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/code_template/C%23_template.cs.erb
 ** "Generated C#":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/Cuke4Nuke/Framework/Languages/Steps.cs
 * "SpecFlow":http://www.specflow.org/
-** IDE support: VS2008, VS2010 and MonoDevelop
-** Runtimes: .NET, Mono, Silverlight, Windows Phone 7 (beta)
+** IDE: VS2008, VS2010 and MonoDevelop
+** Runtime: .NET, Mono, Silverlight, Windows Phone 7 (beta)
 ** Test execution: NUnit, MSTest, xUnit, MbUnit
 * "Gherkin Editor":http://gherkineditor.codeplex.com/
 * "SpecLog":http://www.speclog.net/ 
