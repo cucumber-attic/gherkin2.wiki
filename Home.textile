@@ -1,6 +1,7 @@
 The Gherkin project is a cross-platform, fast "Ragel":http://www.complang.org/ragel based parser for the Gherkin language, a "business-readable domain-specific DSL":http://martinfowler.com/bliki/BusinessReadableDSL.html for behaviour-driven development (BDD). It is the parser that fuels "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber, and it is also fueling a host of other tools. See [[Tool Support]]  for more. 
 
 * [[Downloads]]
+* [[Code-Completion]] (work in progress)
 * Gherkin [[BNF]] 
 * [[Listener API]]
 * [[Tool Support]]
