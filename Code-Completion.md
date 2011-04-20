@@ -1,6 +1,6 @@
 As the number of Gherkin documents (.feature files) grow in a project it often becomes time consuming to edit Gherkin files because the number of Step Definitions also have a tendency to grow.
 
-Editors supporting code completion can help make the editing experience by providing code completion for known Step Definitions. Step Definitions can be written in many different languages, based on several BDD tools such as Cucumber, SpecFlow, Cuke4PHP, Behat etc. Common for them all is that they use Regular Expressions as part of their definitions.
+Editors supporting code completion (see [[Tool-Support]]) can help make the editing experience by providing code completion for known Step Definitions. Step Definitions can be written in many different languages, based on several BDD tools such as Cucumber, SpecFlow, Cuke4PHP, Behat etc. Common for them all is that they use Regular Expressions as part of their definitions.
 
 These Regular Expressions, combined with the total set of Gherkin features in a project can be used to build up a database of meta data to power an editor's code completion. SpecFlow already has excellent support for this.
 
