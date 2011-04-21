@@ -6,7 +6,9 @@ These Regular Expressions, combined with the total set of Gherkin features in a 
 
 The purpose of this document is to define the format of such a database. Each BDD tool would be responsible for implementing functionality to populate a database in this format. The database can then be shared and made available to many different editors, both desktop based and browser based.
 
-(Also see [this thread](http://groups.google.com/group/cukes/browse_thread/thread/90627ad8d4aafb93) for a discussion on this topic)
+See [this thread](http://groups.google.com/group/cukes/browse_thread/thread/90627ad8d4aafb93) for a discussion on this topic
+
+See [Gherkin Editor](https://github.com/cucumber/gherkin-editor) for a web-based implementation of this spec.
 
 ## Design considerations
 
