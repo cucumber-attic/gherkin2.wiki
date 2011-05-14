@@ -42,13 +42,13 @@ If you're using Maven, just add the repo:
 </dependency>
 </pre>
 
-The jar file can also be run as an executable. See .NET exe below. (Just replace <code>gherkin.exe</code> with <code>java -jar gherkin.jar</code>). For the curious, look at "Main.java":http://github.com/aslakhellesoy/gherkin/blob/master/java/src/main/java/gherkin/Main.java - it demonstrates pretty much everything you need to know about how to use the Gherkin API.
+The jar file can also be run as an executable. See .NET exe below. (Just replace <code>gherkin.exe</code> with <code>java -jar gherkin.jar</code>). For the curious, look at "Main.java":http://github.com/cucumber/gherkin/blob/master/java/src/main/java/gherkin/Main.java - it demonstrates pretty much everything you need to know about how to use the Gherkin API.
 
 h2. .NET dll
 
 The .NET dll can be downloaded right here at Github, from the "download":http://github.com/aslakhellesoy/gherkin/downloads section. The dll file is built from the pure java gherkin.jar with <code>ikvmc</code>. In order to use the dll you will also need <code>IKVM.OpenJDK.Core.dll</code>, <code>IKVM.OpenJDK.Text.dll</code> and <code>IKVM.Runtime.dll</code> from "IKVM":http://www.ikvm.net/.
 
-You can see an example of how this dll is used from .NET in "this example":http://github.com/aslakhellesoy/gherkin/blob/master/ikvm/Gherkin/Main.cs.
+You can see an example of how this dll is used from .NET in "this example":http://github.com/cucumber/gherkin/blob/master/ikvm/Gherkin/Main.cs.
 
 The exe file produced from this example is not released, but there is another exe file that is just a pure ikvmc build of the jar - in exe mode.
 
