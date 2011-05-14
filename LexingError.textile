@@ -43,7 +43,7 @@ h3. EOL Comments
 
 h2. What to do when you encounter a LexingError
 
-Look over the common causes. If you still can't figure out what is wrong, you may have found a bug in the Lexer. Open an issue in the Gherkin tracker describing how to reproduce the bug, or hop onto the #cucumber IRC channel and ask for help or verification there. See "the cucumber wiki on getting in touch":http://wiki.github.com/aslakhellesoy/cucumber/get-in-touch for more details on finding help. 
+Look over the common causes. If you still can't figure out what is wrong, you may have found a bug in the Lexer. Open an issue in the Gherkin tracker describing how to reproduce the bug, or hop onto the #cucumber IRC channel and ask for help or verification there. See "the cucumber wiki on getting in touch":http://wiki.github.com/cucumber/cucumber/get-in-touch for more details on finding help. 
 
 h2. LexingError vs. ParseError
 
