@@ -16,7 +16,7 @@ See [Gherkin Editor](https://github.com/cucumber/gherkin-editor) for a web-based
 It should be possible to rebuild the database incrementally when a Step Definition or Gherkin document changes. This is to ensure that code completion in the editor is always up to date without the user having to wait.
 
 ### Cross-platform database format
-In order for the database to be usable on many different platforms, it should be in a format that is easy to query and update. Candidates are JSON or SQLite.
+In order for the database to be usable on many different platforms, it should be in a format that is easy to query and update. JSON is probably the best format for this.
 
 ## Desired editor behaviour
 
