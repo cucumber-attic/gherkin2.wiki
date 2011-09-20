@@ -17,3 +17,7 @@ microgherkin is a "microdata":http://www.w3.org/TR/html5/microdata.html vocabula
   </table>
 </section>
 </pre>
+
+*Comments*
+
+* I think the steps should be list items in an ordered list @<ol>@ tag, rather than a heading --MattWynne
