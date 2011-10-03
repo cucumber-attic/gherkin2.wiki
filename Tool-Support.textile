@@ -6,11 +6,11 @@ All of the tools below support all of the i18n translations of the Gherkin gramm
 
 h3. Editors
 
-* "Cucumber TextMate Bundle":http://github.com/aslakhellesoy/cucumber-tmbundle
+* "Cucumber TextMate Bundle":http://github.com/cucumber/cucumber-tmbundle
 ** !http://img.skitch.com/20100325-kaa9xuxtrcxbh3532tay5ujqbr.jpg!
-** "Code Generator":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Support/bundle_tasks/syntax.rake
-** "Erb Template":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
-** "Generated Lexer":http://github.com/aslakhellesoy/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
+** "Code Generator":https://github.com/cucumber/cucumber-tmbundle/blob/master/support/bundle_tasks/syntax.rake
+** "Erb Template":http://github.com/cucumber/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
+** "Generated Lexer":http://github.com/cucumber/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
 * "vim-cucumber":http://github.com/tpope/vim-cucumber
 ** !http://img.skitch.com/20100325-xkhdecn86s9qafx314cs7mmfey.jpg!
 ** (Code generator not part of the project)
@@ -25,19 +25,19 @@ h3. Editors
 h3. Syntax highlighters
 
 * "Pygments lexer for Gherkin":http://github.com/bmabey/gherkin-pygments-lexer (Used by GitHub).
-** !http://img.skitch.com/20100325-fjkyim5ur514r4y8upqc3a5he5.jpg!:http://github.com/aslakhellesoy/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature
-** "Code Generator":https://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/Rakefile
-** "Erb Template":https://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/lexer.erb.py
-** "Generated Lexer":https://github.com/aslakhellesoy/gherkin-pygments-lexer/blob/master/gherkin_lexer/__init__.py
+** !http://img.skitch.com/20100325-fjkyim5ur514r4y8upqc3a5he5.jpg!:http://github.com/cucumber/cucumber/blob/master/examples/i18n/en-lol/features/stuffing.feature
+** "Code Generator":https://github.com/cucumber/gherkin-pygments-lexer/blob/master/Rakefile
+** "Erb Template":https://github.com/cucumber/gherkin-pygments-lexer/blob/master/lexer.erb.py
+** "Generated Lexer":https://github.com/cucumber/gherkin-pygments-lexer/blob/master/gherkin_lexer/__init__.py
 
 h3. Cucumber "cousins"
 
-* "Cuke4Duke":http://wiki.github.com/aslakhellesoy/cuke4duke/
-** "Code Generator":http://github.com/aslakhellesoy/cuke4duke/blob/master/Rakefile#L30
-** "Erb Template (Java)":https://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/code_generator/I18n.java.erb
-** "Generated Java":https://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/java/cuke4duke/annotation/I18n.java
-** "Erb Template (Scala)":https://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/code_generator/I18n.java.erb
-** "Generated Scala":https://github.com/aslakhellesoy/cuke4duke/blob/master/cuke4duke/src/main/scala/cuke4duke/I18n.scala
+* "Cuke4Duke":http://wiki.github.com/cucumber/cuke4duke/
+** "Code Generator":http://github.com/cucumber/cuke4duke/blob/master/Rakefile#L30
+** "Erb Template (Java)":https://github.com/cucumber/cuke4duke/blob/master/cuke4duke/src/main/code_generator/I18n.java.erb
+** "Generated Java":https://github.com/cucumber/cuke4duke/blob/master/cuke4duke/src/main/java/cuke4duke/annotation/I18n.java
+** "Erb Template (Scala)":https://github.com/cucumber/cuke4duke/blob/master/cuke4duke/src/main/code_generator/I18n.java.erb
+** "Generated Scala":https://github.com/cucumber/cuke4duke/blob/master/cuke4duke/src/main/scala/cuke4duke/I18n.scala
 * "Cuke4Nuke":http://github.com/richardlawrence/Cuke4Nuke
 ** "Code Generator":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/task/Cuke4NukeCodeGeneration.rake
 ** "Erb Template":http://github.com/richardlawrence/Cuke4Nuke/blob/contrib/lib/code_template/C%23_template.cs.erb
