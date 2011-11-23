@@ -48,13 +48,7 @@ Example:
       * I have (\d+) apples in my bowl
       """
 
-The ** indented options are taken from the Gherkin files. This could be implemented with a JSON document that looks like the following:
-
-    {
-      "I have (\\d+) cukes in my belly": [
-        "I have 4 cukes in my belly",
-        "I have 42 cukes in my belly" ],
-      "I have (\\d+) apples in my bowl": []
-    }
+The ** indented options are taken from the Gherkin files. This is implemented with a JSON document. Take a look at [Cucumber's own stepdefs.json file](https://github.com/cucumber/cucumber/blob/master/features/.cucumber/stepdefs.json)
 
 The editor would have an in-memory representation of the JSON document (HashMaps and Arrays). The current step fragment in the editor would then be matched iteratively. When there is a match, add the regexp to the option list, and add elements in the associated array underneath.
+
