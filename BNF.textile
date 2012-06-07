@@ -36,4 +36,4 @@ eol ::= '\r'? '\n'
 white ::= (space | eol)*
 </code> </pre> 
 
-Not much, but it's a start. One suggestion has been to specify Gherkin in the LBNF format used by "bnfc":http://www.cs.chalmers.se/Cs/Research/Language-technology/BNFC/ and defined in great detail "here":http://www.cs.chalmers.se/Cs/Research/Language-technology/BNFC/doc/LBNF-report.pdf [PDF]. This would allow others to easily create parser generators in any of the languages bnfc supports. 
+Not much, but it's a start. One suggestion has been to specify Gherkin in the LBNF format used by "bnfc":http://www.cse.chalmers.se/research/group/Language-technology/BNFC/ and defined in great detail "here":http://www.cs.chalmers.se/Cs/Research/Language-technology/BNFC/doc/LBNF-report.pdf [PDF]. This would allow others to easily create parser generators in any of the languages bnfc supports. 
