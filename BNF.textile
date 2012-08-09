@@ -31,6 +31,7 @@ scenario_keyword ::= 'Scenario:'
 background_keyword ::= 'Background:'
 lines_to_keyword ::= (!(eol space* reserved_words_and_symbols) .)*
 reserved_words_and_symbols ::= (step_keyword keyword_space) | scenario_keyword | scenario_outline_keyword | table | tag | comment_line
+line_to_eol ::= (!eol .)*
 space ::= ' ' | '\t'
 eol ::= '\r'? '\n'
 white ::= (space | eol)*
