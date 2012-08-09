@@ -23,7 +23,6 @@ close_py_string ::= eol space* '"""' white
 cell ::= [^\r\n|] '|'
 row ::= '|' cell+ eol
 table ::= row+
-step ::= step_keyword [^\r\n]+ eol
 step_keyword ::= 'Given' | 'When' | 'Then' | 'And' | 'But'
 examples_keyword ::= 'Examples:'
 scenario_outline_keyword ::= 'Scenario Outline:'
