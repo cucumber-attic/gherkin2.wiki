@@ -21,6 +21,8 @@ h3. Editors
 ** "Erb Template":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/qubit/cucumber/editor/feature.nbs.erb
 ** "Generated Lexer":http://github.com/QuBiT/cucumber-netbeans-plugin/blob/master/src/qubit/cucumber/editor/feature.nbs
 * "cucumber.el":http://github.com/michaelklishin/cucumber.el (Emacs)
+** !http://i.imgur.com/OGV5E.png(feature-mode.el)!
+
 
 h3. Syntax highlighters
 
