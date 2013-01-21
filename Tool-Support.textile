@@ -11,6 +11,7 @@ h3. Editors
 ** "Code Generator":https://github.com/cucumber/cucumber-tmbundle/blob/master/support/bundle_tasks/syntax.rake
 ** "Erb Template":http://github.com/cucumber/cucumber-tmbundle/blob/master/Syntaxes/plaintext_template.erb
 ** "Generated Lexer":http://github.com/cucumber/cucumber-tmbundle/blob/master/Syntaxes/Cucumber%20Plain%20Text%20Feature.tmLanguage
+* "JetBrains RubyMine":http://www.jetbrains.com/ruby/
 * "vim-cucumber":http://github.com/tpope/vim-cucumber
 ** !http://img.skitch.com/20100325-xkhdecn86s9qafx314cs7mmfey.jpg!
 ** (Code generator not part of the project)
@@ -58,8 +59,7 @@ h2. Without full i18n support
 These tools don't (yet) support all of Gherkin's 40 translations. (It would be easy for their maintainers to make them support it - see Tool Developers below).
 
 h3. Editors
-
-* "JetBrains RubyMine":http://www.jetbrains.com/ruby/ - i18n support requested "here":http://youtrack.jetbrains.net/issue/RUBY-5853
+ 
 * "Cuke4Vs":http://github.com/henritersteeg/cuke4vs - i18n support requested "here":http://github.com/henritersteeg/cuke4vs/issues#issue/23
 
 h2. Tool Developers
