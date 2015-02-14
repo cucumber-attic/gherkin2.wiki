@@ -1,14 +1,13 @@
-As the number of Gherkin documents (.feature files) grow in a project it often becomes time consuming to edit Gherkin files because the number of Step Definitions also have a tendency to grow.
+As the number of Gherkin documents (`.feature` files) grow in a project it often becomes time consuming to edit Gherkin files because the number of Step Definitions also have a tendency to grow.
 
-Editors supporting code completion (see [[Tool-Support]]) can help make the editing experience by providing code completion for known Step Definitions. Step Definitions can be written in many different languages, based on several BDD tools such as Cucumber, SpecFlow, Cuke4PHP, Behat etc. Common for them all is that they use Regular Expressions as part of their definitions.
+Editors supporting code completion (see [[Tool-Support]]) can help make the editing experience by providing code completion for known Step Definitions. Step Definitions can be written in many different languages, based on several BDD tools (such as Cucumber, SpecFlow, Cuke4PHP, Behat, etc.). Common to all is the use Regular Expressions as part of their definitions.
 
-These Regular Expressions, combined with the total set of Gherkin features in a project can be used to build up a database of meta data to power an editor's code completion. SpecFlow already has excellent support for this.
+These Regular Expressions, combined with the total set of Gherkin features in a project, can be used to build up a database of meta data to power an editor's code completion. SpecFlow already has excellent support for this.
 
 The purpose of this document is to define the format of such a database. Each BDD tool would be responsible for implementing functionality to populate a database in this format. The database can then be shared and made available to many different editors, both desktop based and browser based.
 
-See [this thread](http://groups.google.com/group/cukes/browse_thread/thread/90627ad8d4aafb93) for a discussion on this topic
-
-See [Gherkin Editor](https://github.com/cucumber/gherkin-editor) for a web-based implementation of this spec.
+* See [this discussion](http://groups.google.com/group/cukes/browse_thread/thread/90627ad8d4aafb93) about this topic
+* See [Gherkin Editor](https://github.com/cucumber/gherkin-editor) for a web-based implementation of this spec
 
 ## Design considerations
 
@@ -20,7 +19,7 @@ In order for the database to be usable on many different platforms, it should be
 
 ## Desired editor behaviour
 
-When the caret is placed right after a step keyword (Given, When Then etc) and the code completion trigger is invoked (often CTRL-space), a popup should appear that:
+When the caret is placed right after a step keyword (`Given`, `When`, `Then`, etc.) and the code completion trigger is invoked (often <kbd>CTRL-space</kbd>), a popup should appear that:
 
 * Lists all available Step Definition Regexen
 * Filters the Regexen as the user types
@@ -48,7 +47,7 @@ Example:
       * I have (\d+) apples in my bowl
       """
 
-The ** indented options are taken from the Gherkin files. This is implemented with a JSON document. Take a look at [Cucumber's own stepdefs.json file](https://github.com/cucumber/cucumber/blob/master/features/.cucumber/stepdefs.json)
+The `**` indented options are taken from the Gherkin files. This is implemented with a JSON document. Take a look at [Cucumber's own `stepdefs.json` file](https://github.com/cucumber/cucumber/blob/master/features/.cucumber/stepdefs.json)
 
-The editor would have an in-memory representation of the JSON document (HashMaps and Arrays). The current step fragment in the editor would then be matched iteratively. When there is a match, add the regexp to the option list, and add elements in the associated array underneath.
+The editor would have an in-memory representation of the JSON document (`HashMaps` and `Arrays`). The current step fragment in the editor would then be matched iteratively. When there is a match, add the regexp to the option list, and add elements in the associated array underneath.
 
